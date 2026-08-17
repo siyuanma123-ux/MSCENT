@@ -1,0 +1,55 @@
+# ============================================================
+# Ablation study configuration
+# Defines which components to ablate and how
+# ============================================================
+
+base_config: "configs/train_single_task_adc.yaml"
+
+ablation_experiments:
+  - name: "no_lesion_aware"
+    description: "Disable lesion-aware loss"
+    overrides:
+      loss.lesion_aware.enabled: false
+
+  - name: "no_uncertainty"
+    description: "Disable uncertainty head and loss"
+    overrides:
+      loss.uncertainty.enabled: false
+      model.uncertainty_head.enabled: false
+
+  - name: "no_ssim"
+    description: "Disable SSIM loss"
+    overrides:
+      loss.ssim_weight: 0.0
+      loss.ms_ssim_weight: 0.0
+
+  - name: "l1_only"
+    description: "Only L1 loss, no auxiliary losses"
+    overrides:
+      loss.primary: "l1"
+      loss.ssim_weight: 0.0
+      loss.ms_ssim_weight: 0.0
+      loss.lesion_aware.enabled: false
+      loss.uncertainty.enabled: false
+
+  - name: "mse_primary"
+    description: "MSE instead of Charbonnier as primary loss"
+    overrides:
+      loss.primary: "mse"
+
+  - name: "no_augmentation"
+    description: "Disable training augmentations"
+    overrides:
+      training.disable_augmentation: true
+
+  - name: "small_roi"
+    description: "Smaller ROI for patch extraction"
+    overrides:
+      roi_size: [128, 128, 24]
+
+  - name: "larger_model"
+    description: "Double filter counts"
+    overrides:
+      model.filters: [64, 128, 256, 512, 1024]
+
+output_dir: "outputs/ablation"

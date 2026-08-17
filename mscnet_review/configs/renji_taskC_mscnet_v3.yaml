@@ -1,0 +1,121 @@
+# Renji TASKC: ADC+DWI→T2  (mscnet_v3, H100 cluster)
+data_config: configs/renji_data.yaml
+experiment_name: renji_taskC_mscnet_v3_h100
+log_dir: /home/cshen/coding/outputs/renji_taskC_mscnet_v3/logs
+logging_backend: tensorboard
+loss:
+  adversarial:
+    enabled: false
+  cross_sequence_consistency:
+    enabled: false
+  edge:
+    enabled: true
+    weight: 0.05
+  focal_frequency:
+    alpha: 1.0
+    enabled: true
+    weight: 0.05
+  lesion_aware:
+    enabled: false
+  ms_ssim_weight: 0.1
+  perceptual:
+    enabled: false
+    weight: 0.02
+  primary: charbonnier
+  ssim_weight: 0.15
+  uncertainty:
+    enabled: false
+  wavelet:
+    enabled: true
+    hf_weight: 3.0
+    weight: 0.1
+manifests:
+  test: /home/cshen/renji_data/manifest/3seq_test.csv
+  train: /home/cshen/renji_data/manifest/3seq_train.csv
+  val: /home/cshen/renji_data/manifest/3seq_val.csv
+model:
+  architecture: mscnet_v3
+  channels:
+  - 32
+  - 64
+  - 128
+  - 256
+  - 512
+  deep_supervision: true
+  in_channels: 2
+  n_res_per_level: 2
+  norm_name: instance
+  out_channels: 1
+  strides:
+  - - 1
+    - 1
+    - 1
+  - - 2
+    - 2
+    - 1
+  - - 2
+    - 2
+    - 2
+  - - 2
+    - 2
+    - 2
+  - - 2
+    - 2
+    - 2
+  transformer_heads: 8
+  upsample_kernel_size:
+  - - 2
+    - 2
+    - 1
+  - - 2
+    - 2
+    - 2
+  - - 2
+    - 2
+    - 2
+  - - 2
+    - 2
+    - 2
+  use_mamba: true
+  use_transformer: true
+  use_wavelet: true
+  wavelet_levels:
+  - 0
+  - 1
+  window_attn_levels:
+  - 0
+  - 1
+num_workers: 4
+optimizer:
+  lr: 0.0002
+  name: adamw
+  weight_decay: 0.0001
+output_dir: /home/cshen/coding/outputs/renji_taskC_mscnet_v3
+pin_memory: true
+scheduler:
+  T_max: 200
+  eta_min: 1.0e-06
+  name: cosine
+  warmup_epochs: 10
+seed: 42
+task:
+  input_channels: 2
+  input_modalities:
+  - adc
+  - dwi
+  name: taskC_t2_completion
+  output_channels: 1
+  target_modality: t2
+training:
+  batch_size: 10
+  multi_gpu: true
+  ds_weight: 0.3
+  early_stopping:
+    enabled: true
+    metric: val_loss
+    patience: 50
+  epochs: 200
+  gradient_clip_norm: 1.0
+  mixed_precision: true
+  save_interval: 50
+  val_interval: 5

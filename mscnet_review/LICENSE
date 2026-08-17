@@ -1,0 +1,86 @@
+CONFIDENTIAL PEER-REVIEW LICENSE (v1.0)
+========================================
+
+Software:   MSCNet — a cross-modal generative model for incomplete and
+            degraded prostate MRI (source code, configuration files,
+            scripts, model weights and accompanying documentation, the
+            "Software").
+
+Manuscript: "A cross-modal generative model for incomplete and degraded
+            prostate MRI with multicentre clinical validation".
+
+Copyright (c) 2026 Siyuan Ma, Liang He, Mengying Zhu, Yi Chai, Mengyao Lyu,
+Haowei Wang, Qizhen Lan, HaoBo Sun, Qixin Zhang, Jingli Chen, Xiaobing Wei,
+Jiaming Liu, Guiqin Liu, Qianwen Zhang, Yang Liu, Dacheng Tao, Guangyu Wu
+and their affiliated institutions. All rights reserved.
+
+--------------------------------------------------------------------------------
+1. PURPOSE AND SCOPE
+--------------------------------------------------------------------------------
+This Software is distributed SOLELY to the handling editor(s) and the
+assigned peer reviewers of the above Manuscript, and only for the purpose of
+confidentially evaluating the scientific and technical claims of the
+Manuscript during the editorial and peer-review process.
+
+This is NOT an open-source license. No open-source rights are granted.
+
+--------------------------------------------------------------------------------
+2. GRANT OF LIMITED RIGHTS
+--------------------------------------------------------------------------------
+Subject to the restrictions below, the copyright holders grant each authorized
+editor/reviewer a personal, non-exclusive, non-transferable, non-sublicensable,
+royalty-free, revocable right to:
+  (a) view and read the Software; and
+  (b) execute the non-redacted portions of the Software on their own secured
+      computing environment strictly for the purpose of assessing the
+      Manuscript.
+
+--------------------------------------------------------------------------------
+3. RESTRICTIONS
+--------------------------------------------------------------------------------
+You MAY NOT, in whole or in part:
+  (a) use the Software for any commercial purpose;
+  (b) redistribute, publish, post, mirror, or otherwise make the Software
+      available to any third party;
+  (c) create derivative works, retrain, fine-tune, or incorporate the
+      Software or the trained weights into any other model or product;
+  (d) use the Software or any idea, method, architecture or weight derived
+      from it in your own research, grant, patent or publication;
+  (e) reverse-engineer, reconstruct, or attempt to recover any portion that
+      is marked "[REDACTED FOR PEER REVIEW]";
+  (f) remove, alter or obscure any copyright, watermark, provenance or
+      attribution notice.
+
+--------------------------------------------------------------------------------
+4. CONFIDENTIALITY
+--------------------------------------------------------------------------------
+The Software constitutes unpublished, confidential intellectual property of
+the copyright holders. You must treat it with at least the same degree of care
+you apply to a confidential manuscript under review, and no less than
+reasonable care. Upon completion of review, or upon request, you must destroy
+all copies in your possession.
+
+--------------------------------------------------------------------------------
+5. REDACTED COMPONENTS
+--------------------------------------------------------------------------------
+Certain core-innovation routines are intentionally redacted in this
+distribution (see README and file headers). Their interfaces and documentation
+are preserved for assessment. The complete, runnable implementation and the
+trained model weights will be released publicly under a separate license upon
+formal acceptance of the Manuscript.
+
+--------------------------------------------------------------------------------
+6. NO WARRANTY
+--------------------------------------------------------------------------------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. THE SOFTWARE IS NOT A
+MEDICAL DEVICE AND MUST NOT BE USED FOR CLINICAL DECISION-MAKING.
+
+--------------------------------------------------------------------------------
+7. TERMINATION
+--------------------------------------------------------------------------------
+This license terminates automatically upon any breach, upon conclusion of the
+peer-review process, or upon written notice from the copyright holders.
+
+By accessing or executing the Software you agree to be bound by these terms.

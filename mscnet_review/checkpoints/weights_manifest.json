@@ -1,0 +1,53 @@
+{
+  "schema": "mscnet-weights-manifest/1.0",
+  "manuscript": "A cross-modal generative model for incomplete and degraded prostate MRI with multicentre clinical validation",
+  "model": "MSCNet",
+  "architecture": "mscnet_v3",
+  "framework": "pytorch",
+  "hash_algorithm": "sha256",
+  "manifest_generated_utc": "2026-08-17T05:34:03Z",
+  "note": "Weight binaries are withheld in the peer-review package; see PROVENANCE.md for controlled access. Hashes cryptographically fix the exact checkpoints used for all reported results.",
+  "checkpoints": [
+    {
+      "logical_name": "mscnet_taskA_T2+ADC-to-DWI_best.pt",
+      "task": "A",
+      "input_modalities": ["t2", "adc"],
+      "target_modality": "dwi",
+      "sha256": "eea4c261e34c1ce402c247295939d28c3e2a9a9d27978daf75747964e8acbc4b",
+      "size_bytes": 1850060300,
+      "trained_utc": "2026-04-06T01:09:52Z",
+      "source_experiment": "renji_taskA_mscnet_v3"
+    },
+    {
+      "logical_name": "mscnet_taskB_T2+DWI-to-ADC_best.pt",
+      "task": "B",
+      "input_modalities": ["t2", "dwi"],
+      "target_modality": "adc",
+      "sha256": "db7351b4dbe5bbd36622d5a5f02a7d544443c3b31763e6f4a418cf9414762b81",
+      "size_bytes": 1850060300,
+      "trained_utc": "2026-04-06T09:36:33Z",
+      "source_experiment": "renji_taskB_mscnet_v3"
+    },
+    {
+      "logical_name": "mscnet_taskC_ADC+DWI-to-T2W_best.pt",
+      "task": "C",
+      "input_modalities": ["adc", "dwi"],
+      "target_modality": "t2w",
+      "sha256": "24649520a5476cc7e9a5f16d67883a049d87bf91538f705c6f5fcf3c93399ab9",
+      "size_bytes": 1850060300,
+      "trained_utc": "2026-04-06T10:34:43Z",
+      "source_experiment": "exp1_highSSIM_lowLR_taskC"
+    },
+    {
+      "logical_name": "mscnet_taskC_ADC+DWI-to-T2W_altL1.pt",
+      "task": "C",
+      "input_modalities": ["adc", "dwi"],
+      "target_modality": "t2w",
+      "sha256": "9b8bb9f12ece8620f51b41ab76da76437ce8b2f6f32961cb9865f0ea493eac1d",
+      "size_bytes": 1850060236,
+      "trained_utc": "2026-04-04T19:36:31Z",
+      "source_experiment": "exp2_L1_maxSSIM_taskC",
+      "role": "ablation/alternative-objective variant"
+    }
+  ]
+}

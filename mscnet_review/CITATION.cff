@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software or refer to the method, please cite the manuscript below."
+title: "MSCNet: a cross-modal generative model for incomplete and degraded prostate MRI"
+authors:
+  - family-names: Ma
+    given-names: Siyuan
+  - family-names: He
+    given-names: Liang
+  - family-names: Zhu
+    given-names: Mengying
+  - family-names: Chai
+    given-names: Yi
+  - family-names: Lyu
+    given-names: Mengyao
+  - family-names: Wang
+    given-names: Haowei
+  - family-names: Lan
+    given-names: Qizhen
+  - family-names: Sun
+    given-names: HaoBo
+  - family-names: Zhang
+    given-names: Qixin
+  - family-names: Chen
+    given-names: Jingli
+  - family-names: Wei
+    given-names: Xiaobing
+  - family-names: Liu
+    given-names: Jiaming
+  - family-names: Liu
+    given-names: Guiqin
+  - family-names: Zhang
+    given-names: Qianwen
+  - family-names: Liu
+    given-names: Yang
+  - family-names: Tao
+    given-names: Dacheng
+  - family-names: Wu
+    given-names: Guangyu
+preferred-citation:
+  type: article
+  title: "A cross-modal generative model for incomplete and degraded prostate MRI with multicentre clinical validation"
+  year: 2026
+  status: submitted
+license: LicenseRef-Confidential-Peer-Review

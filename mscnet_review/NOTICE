@@ -1,0 +1,25 @@
+MSCNet — cross-modal generative model for incomplete and degraded prostate MRI
+================================================================================
+CONFIDENTIAL — PEER-REVIEW DISTRIBUTION ONLY.
+
+(c) 2026 Siyuan Ma, Liang He, Mengying Zhu, Yi Chai, Mengyao Lyu, Haowei Wang,
+Qizhen Lan, HaoBo Sun, Qixin Zhang, Jingli Chen, Xiaobing Wei, Jiaming Liu,
+Guiqin Liu, Qianwen Zhang, Yang Liu, Dacheng Tao, Guangyu Wu, and their
+affiliated institutions. All rights reserved.
+
+Manuscript: "A cross-modal generative model for incomplete and degraded
+prostate MRI with multicentre clinical validation."
+
+This material is provided to editors and reviewers under the Confidential
+Peer-Review License (see LICENSE) solely for evaluating the above manuscript.
+It is NOT open source. Redistribution, commercial use, derivative works, model
+retraining/fine-tuning, and reuse in other research or publications are
+prohibited. Three core routines are redacted ("[REDACTED FOR PEER REVIEW]") and
+trained weights are provided as SHA-256 fingerprints only
+(checkpoints/CHECKSUMS.sha256). Full code and weights are released on acceptance.
+
+Provenance timestamp (package assembled, UTC): 2026-08-17T05:34:03Z
+Weight fingerprints (SHA-256, first 16 hex):
+  Task A (T2+ADC->DWI):  eea4c261e34c1ce4
+  Task B (T2+DWI->ADC):  db7351b4dbe5bbd3
+  Task C (ADC+DWI->T2W): 24649520a5476cc7

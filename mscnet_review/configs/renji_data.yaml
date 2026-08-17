@@ -1,0 +1,32 @@
+# ============================================================
+# Data configuration for Renji Hospital private dataset
+# ============================================================
+
+data_root: null  # paths in manifest are absolute
+
+modality_columns:
+  t2:  "t2_file"
+  t1:  "t1_file"
+  dwi: "dwi_file"
+  adc: "adc_file"
+
+metadata_columns:
+  - "patient_id"
+
+# Spatial settings — resample all modalities to common grid
+spacing: [0.5, 0.5, 3.0]
+orientation: "RAS"
+roi_size: [192, 192, 32]
+
+# Intensity normalisation
+intensity_norm:
+  method: "percentile"
+  lower_percentile: 0.5
+  upper_percentile: 99.5
+  clip: true
+
+registration:
+  enabled: false
+
+num_workers: 4
+pin_memory: true
